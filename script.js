@@ -12,7 +12,7 @@ let score = 0;
 let timerId = null;
 let spawnInterval = 900;
 let countdown = 30;
-const colorClasses = ['beige','tan','chocolate','dark','sandy'];
+const colorClasses = ['lightgreen','yellow','orange','lightblue','purple','violet','pink','red'];
 
 function randomTime(min, max) {
   return Math.round(Math.random() * (max - min) + min);

@@ -11,16 +11,16 @@ Otevři `index.html` v prohlížeči (např. dvojklikem nebo přes `Live Server`
 - Výsledek se uloží jako `High score` v `localStorage`.
 
 ## Obtížnosti
-- `Very Easy` — moles se objevují pomaleji (nejjednodušší)
-- `Easy` — pomalejší tempo pro pohodové hraní
-- `Casual` — klidnější tempo
-- `Normal` — výchozí nastavení
-- `Hard` — rychlejší spawn
-- `Very Hard` — vysoké tempo
-- `Insane` — velmi rychlé (neprodyšné)
+- `Relaxed` — moles se objevují nejpomaleji a hra je velmi klidná
+- `Gentle` — pomalé tempo pro pohodové hraní
+- `Casual` — stále pomalejší tempo pro pohodlné chycení
+- `Standard` — výchozí nastavení s mírně pomalejším spawnem
+- `Challenge` — trochu rychlejší spawn, ale stále zábavné
+- `Intense` — rychlejší tempo pro zkušené hráče
+- `Extreme` — nejrychlejší režim, pořád ale snesitelný
 
 ## Varianty krtků
-Moles mají nyní různé přirozené barvy (beige, tan, chocolate, dark, sandy), které se náhodně při spawnování přiřadí.
+Moles mají nyní barevné varianty v odstínech light green, yellow, orange, light blue, purple, violet, pink a red, které se náhodně při spawnování přiřadí.
 
 ## Součásti
 - `index.html` — struktura hry
