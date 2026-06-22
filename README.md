@@ -19,6 +19,9 @@ Otevři `index.html` v prohlížeči (např. dvojklikem nebo přes `Live Server`
 - `Very Hard` — vysoké tempo
 - `Insane` — velmi rychlé (neprodyšné)
 
+## Varianty krtků
+Moles mají nyní různé přirozené barvy (beige, tan, chocolate, dark, sandy), které se náhodně při spawnování přiřadí.
+
 ## Součásti
 - `index.html` — struktura hry
 - `styles.css` — styly a rozvržení

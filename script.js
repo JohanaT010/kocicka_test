@@ -12,6 +12,7 @@ let score = 0;
 let timerId = null;
 let spawnInterval = 900;
 let countdown = 30;
+const colorClasses = ['beige','tan','chocolate','dark','sandy'];
 
 function randomTime(min, max) {
   return Math.round(Math.random() * (max - min) + min);
@@ -30,6 +31,16 @@ function peep() {
   const hole = randomHole();
   if (!hole) return;
   const mole = hole.querySelector('.mole');
+  // don't spawn in holes already smashed
+  if (hole.dataset.smashed === 'true') {
+    if (!timeUp) peep();
+    return;
+  }
+  // pick random color class
+  // remove previous color classes
+  colorClasses.forEach(c => mole.classList.remove(c));
+  const col = colorClasses[Math.floor(Math.random() * colorClasses.length)];
+  mole.classList.add(col);
   mole.classList.add('show');
   mole.dataset.active = 'true';
   setTimeout(() => {
@@ -73,6 +84,8 @@ function startGame() {
   holes.forEach(h => {
     const m = h.querySelector('.mole');
     m.classList.remove('smashed');
+    // remove color classes so new colors will be applied when spawning
+    colorClasses.forEach(c => m.classList.remove(c));
     m.dataset.smashed = 'false';
     h.dataset.smashed = 'false';
     m.classList.remove('show');

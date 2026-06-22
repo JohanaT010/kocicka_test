@@ -131,8 +131,7 @@ body {
 
 .mole.smashed {
   transform: translateY(8%);
-  background: linear-gradient(circle at 35% 30%, #9e6a5b, #6b3b2a);
-  filter: saturate(0.9) contrast(0.95);
+  filter: saturate(0.8) brightness(0.92) contrast(0.95);
 }
 
 .mole.smashed::before,
@@ -141,7 +140,7 @@ body {
   position: absolute;
   width: 44px;
   height: 4px;
-  background: rgba(255, 220, 235, 0.9);
+  background: rgba(255, 230, 235, 0.95);
   left: 50%;
   top: 44%;
   transform-origin: center;
@@ -150,6 +149,13 @@ body {
 
 .mole.smashed::before { transform: translateX(-50%) rotate(25deg); }
 .mole.smashed::after { transform: translateX(-50%) rotate(-25deg); }
+
+/* natural color variants for moles */
+.mole.beige { background: radial-gradient(circle at 35% 30%, #d6b79a, #b8876b); }
+.mole.tan { background: radial-gradient(circle at 35% 30%, #e0c7a8, #c49a71); }
+.mole.chocolate { background: radial-gradient(circle at 35% 30%, #7a4b33, #5a331f); }
+.mole.dark { background: radial-gradient(circle at 35% 30%, #5b3f36, #40281a); }
+.mole.sandy { background: radial-gradient(circle at 35% 30%, #c9a56b, #a67845); }
 
 .cat-ear.left {
   left: 22px;
