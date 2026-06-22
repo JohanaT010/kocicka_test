@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Whac-A-Mole</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="game-header">
+        <h1>Whac-A-Mole</h1>
+        <div class="scoreboard">
+          <div>Score: <span id="score">0</span></div>
+          <div>Time: <span id="time">30</span>s</div>
+          <div>High: <span id="highscore">0</span></div>
+        </div>
+      </header>
+
+      <section class="controls">
+        <button id="startBtn" class="btn">Start</button>
+        <button id="resetBtn" class="btn btn-ghost">Reset</button>
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty">
+          <option value="1800">Very Easy</option>
+          <option value="1400">Easy</option>
+          <option value="1200">Casual</option>
+          <option value="900" selected>Normal</option>
+          <option value="600">Hard</option>
+          <option value="450">Very Hard</option>
+          <option value="300">Insane</option>
+        </select>
+      </section>
+
+      <section class="board" id="board" aria-live="polite">
+        <!-- 9 holes -->
+        <div class="hole" data-index="0"><div class="mole"></div></div>
+        <div class="hole" data-index="1"><div class="mole"></div></div>
+        <div class="hole" data-index="2"><div class="mole"></div></div>
+        <div class="hole" data-index="3"><div class="mole"></div></div>
+        <div class="hole" data-index="4"><div class="mole"></div></div>
+        <div class="hole" data-index="5"><div class="mole"></div></div>
+        <div class="hole" data-index="6"><div class="mole"></div></div>
+        <div class="hole" data-index="7"><div class="mole"></div></div>
+        <div class="hole" data-index="8"><div class="mole"></div></div>
+      </section>
+
+      <footer class="hint">Click the mole as it pops up to score!</footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
